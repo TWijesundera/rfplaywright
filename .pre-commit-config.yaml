@@ -8,3 +8,11 @@ repos:
         args: [--fix]
       # Run the formatter.
       - id: ruff-format
+  - repo: https://github.com/MarketSquare/robotframework-robocop
+    # Robocop version.
+    rev: v8.1.0
+    hooks:
+      # Run the linter.
+      - id: robocop
+      # Run the formatter.
+      - id: robocop-format
